@@ -1,0 +1,15 @@
+# Datos generados
+data/
+delta/
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# Spark logs
+derby.log
+metastore_db/
+spark-warehouse/
